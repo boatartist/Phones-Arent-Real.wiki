@@ -549,3 +549,12 @@ Some screenshots:
 ## July 22, 2025
 As expected, there are absolutely 0 issues (sarcasm) with my suspicious blender/solidworks monstrosity, but it's good to see how it looks and think about wires in the real world ig. 
 ![WIN_20250722_14_59_12_Pro](https://github.com/user-attachments/assets/5c6c258a-aa60-402f-a3de-698b5638c10f)
+
+## August 12, 2025
+I'm presenting this project virtually at PyConAU in a month!!! Quite excited, but also quite nervous and also there's a lot that needs to get done, as soon as I finish trial exams, so for now I'll just list things that need to happen.
+1. Order and assemble new PCB
+2. Solder another USB connecter to allow modem dongle and microphone to be connected at the same time
+3. Fix blender model/make proper shell with hinge, mounting points/holes for every component
+4. Mock up an SMS interface using notes functionality and SQL database
+5. Try to get Selenium working to get actual texts
+6. Make sure that balancing works/servo strength
