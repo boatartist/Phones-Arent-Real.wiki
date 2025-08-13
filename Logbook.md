@@ -558,3 +558,9 @@ I'm presenting this project virtually at PyConAU in a month!!! Quite excited, bu
 4. Mock up an SMS interface using notes functionality and SQL database
 5. Try to get Selenium working to get actual texts
 6. Make sure that balancing works/servo strength
+
+## August 14, 2025
+I've been working on the solidworks model, using 3d models of all the parts to make sure my measurements are right (grabcad i❤️u) and it's looking pretty good, but I'm worried that it's going to be too heavy or not print very well, we'll have to wait and see I guess. So far I've dealt with the camera, battery, switch, servo, power board/charging port and display, but I need to find space for the microphone, usb breakout board and modem and get the mounting right for the pi zero itself, but I'm cautiously optimistic. I've added a hinge so that the two halves sit nicely together and you can access stuff without pulling anything apart or accidentally disconnecting wires, which was an issue with my last design when I kept pulling the camera apart.
+
+<img width="909" height="1099" alt="image" src="https://github.com/user-attachments/assets/3d01219c-ad60-44ba-8df6-2ff382ee6024" />
+<img width="886" height="1344" alt="image" src="https://github.com/user-attachments/assets/ee9ae363-7afe-4e6e-9252-39130dd7c500" />
