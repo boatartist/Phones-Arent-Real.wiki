@@ -564,3 +564,18 @@ I've been working on the solidworks model, using 3d models of all the parts to m
 
 <img width="909" height="1099" alt="image" src="https://github.com/user-attachments/assets/3d01219c-ad60-44ba-8df6-2ff382ee6024" />
 <img width="886" height="1344" alt="image" src="https://github.com/user-attachments/assets/ee9ae363-7afe-4e6e-9252-39130dd7c500" />
+
+## August 19, 2025
+I've printed the hinge, bottom shell and slightly revised base and assembled them, and it's looking pretty good.
+
+<img width="899" height="1003" alt="image" src="https://github.com/user-attachments/assets/af0dd7e8-ed82-445d-874f-75a0e7486b7f" />
+
+I also had to scratch out and re-paint the little dot on the switch, which I've now wired through the shell to turn the battery on and off, because the logic was backwards and connecting the ports turns it off rather than vice versa, but I think my generous dob of model paint looks pretty convincing. 
+
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/a254be82-7c10-4242-a135-1183026d5948" />
+
+There are still some issues with this shell, the servo is now a bit too loose, the battery and switch knock against each other and the arms which hold the pi in place had to be bent to slide the battery in, but it works enough for the current timeframe, and I'm quite happy. I also ordered a new PCB from JLCPCB, which should arrive in the next week, yay! The only big issue right now, until I have the galah fully assembled, is finding M2 screws to mount the screen. I had previously assumed that they were M2.5, the same as the Raspberry Pi, and I bought a [spacer kit](https://www.jaycar.com.au/m2-5-spacer-kit-to-suit-raspberry-pi-hats-4-x-11mm-spacer-and-4-x-6mm-screws/p/HP0850) from Jaycar. These spacers and screws are being used for mounting the Pi itself, but I'm going to need to buy smaller screws to get the screen secured. I think maybe [this kit](https://core-electronics.com.au/metal-screw-nut-and-mounting-kit-m2.html), which is a bit overkill, might be the way to go, and then I'll have 60-something screws and a whole bunch of spacers for all my future needs, and a box to stop myself from losing them. 
+
+<img width="535" height="1085" alt="ooh PCB, embedded just for aesthetics" src="https://github.com/user-attachments/assets/6b08d12a-0810-417a-a4e4-e14d67a7abd6" />
+
+[Time 'til pycon](https://www.timeanddate.com/countdown/launch?iso=20250906T00&p0=152&msg=PyConAU+2025&ud=2&font=slab)
