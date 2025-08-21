@@ -1,0 +1,1 @@
+### Phones Aren't Real is an open source Raspberry Pi powered python project, check it out at PyconAU 2025 in the education showcase.
