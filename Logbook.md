@@ -596,4 +596,6 @@ with sync_playwright() as p:
     page.goto("http://192.168.0.1")
 
     png_bytes = page.screenshot()
-    img = Image.open(io.BytesIO(png_bytes))```
+    img = Image.open(io.BytesIO(png_bytes)) ```
+
+Oh another thing, EasyEDA sent me an automatic email about [this competition](https://oshwlab.com/activities/stars2026) which I might enter for the $100 JLCPCB coupon
