@@ -579,3 +579,21 @@ There are still some issues with this shell, the servo is now a bit too loose, t
 <img width="535" height="1085" alt="ooh PCB, embedded just for aesthetics" src="https://github.com/user-attachments/assets/6b08d12a-0810-417a-a4e4-e14d67a7abd6" />
 
 [Time 'til pycon](https://www.timeanddate.com/countdown/launch?iso=20250906T00&p0=152&msg=PyConAU+2025&ud=2&font=slab)
+
+## March 25, 2026
+I'm trying out a new library "playwright" in the place of Selenium, which looks like it might be promising to get texts working. I did consider getting into Android development and installing a custom Android OS on the Pi to run, which would allow me to access necessary apps, but that would still require getting HDMI output on the screen and kind of goes against the whole premise of the project, so I'll put it on the backburner for now. 
+
+Playwright is currently installing but I'm worried it might be too big for the Pi Zero, which as we know can't even normally run a browser, but fingers crossed it works because it has a really easy screenshotting function which is ideal for displaying it on the screen through PIL. 
+
+This is the code that ChatGPT suggested (ik I shouldn't use it but sometimes it is useful):
+``` from playwright.sync_api import sync_playwright
+from PIL import Image
+import io
+
+with sync_playwright() as p:
+    browser = p.chromium.launch()
+    page = browser.new_page(viewport={"width": 240, "height": 240})
+    page.goto("http://192.168.0.1")
+
+    png_bytes = page.screenshot()
+    img = Image.open(io.BytesIO(png_bytes))```
